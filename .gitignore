@@ -1,0 +1,26 @@
+# Ignore everything
+*
+
+# Allow folders
+!*/
+
+# Allow required files
+!*.py
+!*.csv
+!*.xlsx
+
+# Keep gitignore
+!.gitignore
+
+
+# Ignore virtual environments
+venv/
+venv311/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore logs
+*.log
+nohup.out
